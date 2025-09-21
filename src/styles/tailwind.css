@@ -1,0 +1,263 @@
+/* src/styles/tailwind.css */
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Project-level component utilities */
+
+/* Typography */
+.heading-xl {
+  @apply text-4xl md:text-5xl font-bold text-gray-900 tracking-tight;
+}
+
+.heading-lg {
+  @apply text-3xl md:text-4xl font-bold text-gray-900 tracking-tight;
+}
+
+.heading-md {
+  @apply text-2xl md:text-3xl font-bold text-gray-900 tracking-tight;
+}
+
+.heading-sm {
+  @apply text-xl md:text-2xl font-bold text-gray-900 tracking-tight;
+}
+
+.body-lg {
+  @apply text-lg text-gray-600 leading-relaxed;
+}
+
+.body-md {
+  @apply text-base text-gray-600 leading-relaxed;
+}
+
+.body-sm {
+  @apply text-sm text-gray-600 leading-relaxed;
+}
+
+.body-xs {
+  @apply text-xs text-gray-500 leading-relaxed;
+}
+
+/* Buttons */
+.btn {
+  @apply inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold 
+         transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 
+         focus:ring-offset-2 shadow-md hover:shadow-lg;
+}
+
+.btn-primary {
+  @apply btn bg-gradient-to-r from-pink-300 to-blue-300 text-gray-800 
+         hover:from-pink-400 hover:to-blue-400;
+}
+
+.btn-secondary {
+  @apply btn bg-white bg-opacity-70 text-gray-800 hover:bg-opacity-90 focus:ring-pink-500;
+}
+
+.btn-icon {
+  @apply p-3 rounded-xl hover:bg-white hover:bg-opacity-50 transition-colors duration-300 ease-in-out;
+}
+
+.btn-icon-primary {
+  @apply btn-icon text-gray-600 hover:text-gray-800;
+}
+
+/* Cards */
+.card {
+  @apply bg-white bg-opacity-70 backdrop-blur-sm rounded-2xl shadow-lg 
+         transition-all duration-300 ease-in-out hover:shadow-xl;
+}
+
+.card-featured {
+  @apply bg-white rounded-3xl p-8 shadow-lg transition-all duration-300 ease-in-out 
+         hover:shadow-xl border border-gray-100;
+}
+
+.card-compact {
+  @apply card p-4;
+}
+
+/* Forms */
+.form-field {
+  @apply mb-6;
+}
+
+.form-label {
+  @apply block text-sm font-semibold text-gray-700 mb-2;
+}
+
+.form-input {
+  @apply w-full px-5 py-4 bg-white bg-opacity-70 backdrop-blur-sm border border-pink-200 
+         rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-transparent 
+         transition-all duration-300 ease-in-out shadow-sm;
+}
+
+.form-textarea {
+  @apply form-input min-h-[140px] resize-none;
+}
+
+/* Navigation */
+.nav-bar {
+  @apply fixed bottom-0 left-0 right-0 flex justify-around items-center 
+         bg-pink-200 bg-opacity-70 backdrop-blur-sm border-t border-pink-300 
+         px-8 py-3 md:hidden;
+}
+
+.nav-link {
+  @apply flex flex-col items-center text-xs font-medium text-gray-600 
+         hover:text-gray-800 transition-colors duration-300;
+}
+
+.nav-link-active {
+  @apply text-gray-800 bg-white bg-opacity-50;
+}
+
+/* Headers */
+.header {
+  @apply bg-pink-200 bg-opacity-70 backdrop-blur-sm px-6 py-4 flex items-center justify-between 
+         sticky top-0 z-40 shadow-sm;
+}
+
+.header-title {
+  @apply text-xl font-bold text-gray-700;
+}
+
+/* Chat */
+.chat-bubble {
+  @apply max-w-[85%] rounded-2xl px-5 py-4 transition-all duration-300 ease-in-out shadow-sm;
+}
+
+.chat-bubble-user {
+  @apply chat-bubble bg-gradient-to-r from-pink-300 to-blue-300 text-gray-800 shadow-md;
+}
+
+.chat-bubble-ai {
+  @apply chat-bubble bg-white bg-opacity-70 backdrop-blur-sm text-gray-800 border border-pink-200;
+}
+
+/* Layout */
+.page-container {
+  @apply min-h-screen bg-gradient-to-br from-pink-100 via-blue-50 to-blue-100;
+}
+
+.page-content {
+  @apply flex-1 overflow-y-auto pb-24 pt-6;
+}
+
+.page-header {
+  @apply pt-10 pb-8 px-6;
+}
+
+/* Utilities */
+.gradient-bg {
+  @apply bg-gradient-to-br from-pink-100 via-blue-50 to-blue-100;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-pink-600 to-blue-600 bg-clip-text text-transparent;
+}
+
+.gradient-card {
+  @apply bg-gradient-to-r from-pink-300 to-blue-300 rounded-2xl text-gray-800 shadow-xl;
+}
+
+.text-align-center {
+  @apply text-center;
+}
+
+.text-align-right {
+  @apply text-right;
+}
+
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.flex-between {
+  @apply flex items-center justify-between;
+}
+
+.flex-start {
+  @apply flex items-center justify-start;
+}
+
+.flex-end {
+  @apply flex items-center justify-end;
+}
+
+/* Modern enhancements */
+.modern-card {
+  @apply bg-white bg-opacity-70 backdrop-blur-sm rounded-2xl p-6 shadow-lg 
+         transition-all duration-300 ease-in-out hover:shadow-xl;
+}
+
+.modern-button {
+  @apply inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold 
+         transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 
+         focus:ring-offset-2 shadow-md hover:shadow-lg;
+}
+
+.modern-input {
+  @apply w-full px-5 py-4 bg-white bg-opacity-70 backdrop-blur-sm border border-pink-200 
+         rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-transparent 
+         transition-all duration-300 ease-in-out shadow-sm;
+}
+
+.modern-container {
+  @apply max-w-7xl mx-auto px-6;
+}
+
+.modern-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8;
+}
+
+.modern-section {
+  @apply py-16;
+}
+
+.modern-section-title {
+  @apply text-4xl font-bold text-gray-900 mb-6;
+}
+
+.modern-section-subtitle {
+  @apply text-xl text-gray-600 mb-10;
+}
+
+/* Enhanced modern utilities */
+.modern-gradient-bg {
+  @apply bg-gradient-to-br from-pink-100 via-blue-50 to-blue-100;
+}
+
+.modern-shadow {
+  @apply shadow-lg transition-all duration-300 ease-in-out hover:shadow-xl;
+}
+
+.modern-rounded {
+  @apply rounded-2xl;
+}
+
+.modern-transition {
+  @apply transition-all duration-300 ease-in-out;
+}
+
+.modern-focus {
+  @apply focus:outline-none focus:ring-2 focus:ring-pink-300 focus:ring-offset-2;
+}
+
+.modern-card-hover {
+  @apply modern-card hover:shadow-2xl;
+}
+
+.modern-button-primary {
+  @apply modern-button bg-gradient-to-r from-pink-300 to-blue-300 text-gray-800 
+         hover:from-pink-400 hover:to-blue-400;
+}
+
+.modern-button-secondary {
+  @apply modern-button bg-white bg-opacity-70 text-gray-800 hover:bg-opacity-90;
+}
+
+.modern-button-icon {
+  @apply p-3 rounded-xl hover:bg-white hover:bg-opacity-50 transition-colors duration-300 ease-in-out;
+}
